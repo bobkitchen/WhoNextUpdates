@@ -7,6 +7,16 @@
         <language>en</language>
         <item>
             <title>1.0</title>
+            <pubDate>Tue, 15 Dec 2026 15:08:55 GMT</pubDate>
+            <sparkle:version>157</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <sparkle:releaseNotesLink>https://github.com/bobkitchen/WhoNextUpdates/releases/download/v1.0.157/WhoNext-1.0-157.html</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/bobkitchen/WhoNextUpdates/releases/download/v1.0.157/WhoNext-1.0-157.zip" sparkle:edSignature="BnTtfW7WHyPWXiWDTMCXKf3++W6PbAC9OFEnmoW1Tben4J173KMmOcaDJxJMj1vTSkcb7hr9/We6ePSSgmifBQ==" length="56060975" type="application/octet-stream"/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Sat, 12 Dec 2026 17:38:32 GMT</pubDate>
             <sparkle:version>156</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
